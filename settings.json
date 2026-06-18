@@ -1,0 +1,7 @@
+{
+    "jw_threshold": 0.85,
+    "cosine_threshold": 0.75,
+    "strictness": "balanced",
+    "standardize_address": true,
+    "strip_phone_country": true
+}
